@@ -1,0 +1,9 @@
+pytesseract
+opencv-python
+pillow
+fastapi
+uvicorn
+python-multipart
+pdf2image
+python-docx
+openpyxl
